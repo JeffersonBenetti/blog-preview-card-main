@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --background: hsl(47, 88%, 63%);
+    --backgroundCard: hsl(0, 0%, 100%);
+    --primary: hsl(0, 0%, 42%);
+    --secundary: hsl(0, 0%, 7%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background: var(--background);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+main {
+    width: 90%;
+    max-width: 400px;
+    min-width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    background: var(--backgroundCard);
+    box-shadow: 10px 12px 0px #000000;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.learning {
+    display: inline-block;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: var(--secundary);
+    font-weight: 800;
+    background-color: var(--background);
+    margin: 20px 0 15px;
+}
+
+.published {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 25px;
+    color: var(--secundary);
+    font-weight: 800;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+h1:active {
+    color: var(--background);
+}
+
+.description {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: 30px;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar img {
+    width: 30px;
+}
+
+.avatar p {
+    font-size: 16px;
+    color: var(--secundary);
+    font-weight: 800;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 500px;
+    height: 40px;
+    background: #1d1d1d;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+footer p {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+footer p a {
+    color: red;
+}
