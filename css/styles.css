@@ -113,3 +113,13 @@ footer p {
 footer p a {
     color: red;
 }
+
+@media screen and (max-width: 550px) {
+    footer {
+        width: 300px;
+    }
+
+    footer p {
+        font-size: 10px;
+    }
+}
