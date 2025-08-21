@@ -28,8 +28,8 @@ Os usuários devem ser capazes de:
 
 ### Links
 
-- URL da solução: [Adicione a URL da solução aqui](https://github.com/JeffersonBenetti/blog-preview-card-main)
-- URL do site ativo: [Adicione a URL do site ativo aqui](https://your-active-site-url.com)
+- URL da solução: [Veja minha solução](https://www.frontendmentor.io/solutions/carto-de-visualizao-do-blog-usando-html-e-css-8OBXmNA-73)
+- URL do site ativo: [Acessar](https://desafio-frontendmentor-jbenetti.netlify.app/)
 
 ## Meu processo
 
@@ -89,5 +89,5 @@ Hoje tenho mais domínio em HTML, CSS e JavaScript, além de experiência com Re
 
 ## Autor
 
-- Site - [Jefferson Benetti](https://www.linkedin.com/in/jeffersonbenetti/)
-- Mentor Frontend - [@yourusername](https://www.frontendmentor.io/profile/JeffersonBenetti)
+- Site - [Meu Linkedin](https://www.linkedin.com/in/jeffersonbenetti/)
+- Mentor Frontend - [@JeffersonBenetti](https://www.frontendmentor.io/profile/JeffersonBenetti)
